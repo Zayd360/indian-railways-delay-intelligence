@@ -1,0 +1,323 @@
+{
+  "files": {
+    "count": 33,
+    "first": "2026-11-01.parquet",
+    "last": "2026-12-03.parquet",
+    "total_bytes": 52153384,
+    "total_mb": 52.15
+  },
+  "rows_all_files": 5220673,
+  "rows_excluded_outside_nov_start": 478441,
+  "rows": 4742232,
+  "runs": 249511,
+  "trains": 10860,
+  "start_date_min": "2026-11-01",
+  "start_date_max": "2026-11-30",
+  "columns": {
+    "train_number": "str",
+    "train_name": "str",
+    "category": "str",
+    "start_date": "object",
+    "status": "category",
+    "seq": "int16",
+    "station_code": "str",
+    "scheduled_arrival": "datetime64[ms, UTC+05:30]",
+    "scheduled_departure": "datetime64[ms, UTC+05:30]",
+    "actual_arrival": "datetime64[ms, UTC+05:30]",
+    "actual_departure": "datetime64[ms, UTC+05:30]",
+    "arrival_reported": "object",
+    "departure_reported": "object",
+    "arrival_delay_min": "float64",
+    "departure_delay_min": "float64",
+    "run_quality": "float32"
+  },
+  "missing_pct": {
+    "train_number": 0.0,
+    "train_name": 0.0,
+    "category": 0.0,
+    "start_date": 0.0,
+    "status": 0.0,
+    "seq": 0.0,
+    "station_code": 0.0,
+    "scheduled_arrival": 5.27,
+    "scheduled_departure": 5.27,
+    "actual_arrival": 35.283,
+    "actual_departure": 35.2,
+    "arrival_reported": 0.011,
+    "departure_reported": 0.011,
+    "arrival_delay_min": 35.29,
+    "departure_delay_min": 35.208,
+    "run_quality": 0.0
+  },
+  "duplicate_stop_rows": 0,
+  "status_runs": {
+    "completed": 237135,
+    "cancelled": 3719,
+    "incomplete": 3562,
+    "partially_cancelled": 3115,
+    "not_started": 1487,
+    "diverted": 493
+  },
+  "category_runs": {
+    "SUB": 78832,
+    "MEMU": 40911,
+    "MEX": 40192,
+    "PAS": 34423,
+    "SUF": 21107,
+    "DMU": 16726,
+    "TOD": 4937,
+    "VNDB": 4018,
+    "EMU": 2549,
+    "JSH": 1471,
+    "SHT": 1139,
+    "RAJ": 858,
+    "AMTB": 622,
+    "DRNT": 572,
+    "GBR": 517,
+    "TEJ": 198,
+    "PEXP": 178,
+    "VNDS": 105,
+    "VNDM": 102,
+    "TRST": 53,
+    "INGL": 1
+  },
+  "run_quality_runs": {
+    "median": 0.699999988079071,
+    "p25": 0.4285714328289032,
+    "p75": 0.9487179517745972,
+    "min": 0.0,
+    "max": 3.25,
+    "runs_over_1": 75,
+    "pct_rows_reported_arrival": 64.688,
+    "pct_rows_reported_departure": 64.77
+  },
+  "arrival_delay_min": {
+    "n": 3068699,
+    "median": 16.0,
+    "p90": 103.0,
+    "p99": 401.0,
+    "min": -1544.0,
+    "max": 3926.0,
+    "pct_negative": 8.345,
+    "pct_over_60": 17.965
+  },
+  "departure_delay_min": {
+    "n": 3072601,
+    "median": 17.0,
+    "p90": 103.0,
+    "p99": 392.0,
+    "min": -1250.0,
+    "max": 3921.0,
+    "pct_negative": 0.049,
+    "pct_over_60": 18.082
+  },
+  "stops_per_run": {
+    "median": 17.0,
+    "mean": 19.01,
+    "p90": 33.0,
+    "p99": 60.0,
+    "min": 2,
+    "max": 119
+  },
+  "null_pct_by_position": {
+    "origin": {
+      "scheduled_arrival": 100.0,
+      "scheduled_departure": 0.0,
+      "actual_arrival": 99.995,
+      "actual_departure": 3.927,
+      "arrival_delay_min": 100.0,
+      "departure_delay_min": 3.927
+    },
+    "middle": {
+      "scheduled_arrival": 0.006,
+      "scheduled_departure": 0.01,
+      "actual_arrival": 33.303,
+      "actual_departure": 33.232,
+      "arrival_delay_min": 33.307,
+      "departure_delay_min": 33.237
+    },
+    "destination": {
+      "scheduled_arrival": 0.074,
+      "scheduled_departure": 100.0,
+      "actual_arrival": 4.239,
+      "actual_departure": 99.943,
+      "arrival_delay_min": 4.303,
+      "departure_delay_min": 100.0
+    }
+  },
+  "sanity": {
+    "scheduled_departure_before_arrival": 1335,
+    "actual_departure_before_arrival": 102,
+    "seq_not_contiguous_runs": 184,
+    "runs_with_repeated_station": 619,
+    "scheduled_arrival_backwards_vs_prev_stop": 1334,
+    "scheduled_departure_backwards_vs_prev_stop": 0,
+    "actual_arrival_backwards_vs_prev_stop": 662,
+    "actual_departure_backwards_vs_prev_stop": 306,
+    "arrival_delay_min_mismatch_rows": 0,
+    "departure_delay_min_mismatch_rows": 0
+  },
+  "anchor_stations": {
+    "JRC": {
+      "rows": 2381,
+      "runs": 2381,
+      "trains": 145
+    },
+    "JUC": {
+      "rows": 3432,
+      "runs": 3432,
+      "trains": 180
+    },
+    "LDH": {
+      "rows": 4133,
+      "runs": 4133,
+      "trains": 254
+    },
+    "ASR": {
+      "rows": 2764,
+      "runs": 2764,
+      "trains": 151
+    },
+    "NDLS": {
+      "rows": 7650,
+      "runs": 7650,
+      "trains": 365
+    },
+    "DLI": {
+      "rows": 6224,
+      "runs": 6224,
+      "trains": 275
+    },
+    "ANVT": {
+      "rows": 1871,
+      "runs": 1871,
+      "trains": 171
+    },
+    "NZM": {
+      "rows": 3859,
+      "runs": 3859,
+      "trains": 256
+    },
+    "DEE": {
+      "rows": 1530,
+      "runs": 1530,
+      "trains": 84
+    },
+    "PNBE": {
+      "rows": 6309,
+      "runs": 6309,
+      "trains": 363
+    },
+    "GAYA": {
+      "rows": 3959,
+      "runs": 3959,
+      "trains": 244
+    },
+    "PPTA": {
+      "rows": 1987,
+      "runs": 1987,
+      "trains": 132
+    },
+    "DNR": {
+      "rows": 3685,
+      "runs": 3685,
+      "trains": 250
+    },
+    "ARA": {
+      "rows": 3805,
+      "runs": 3805,
+      "trains": 286
+    },
+    "DDU": {
+      "rows": 5613,
+      "runs": 5613,
+      "trains": 494
+    }
+  },
+  "corridor_definitions": {
+    "strict_base_P_D_B": {
+      "runs": 9,
+      "trains": 2,
+      "rows": 153,
+      "completed_runs": 9
+    },
+    "strict_wide_P_D_B": {
+      "runs": 9,
+      "trains": 2,
+      "rows": 153,
+      "completed_runs": 9
+    },
+    "punjab_delhi_base": {
+      "runs": 1823,
+      "trains": 103,
+      "rows": 57238,
+      "completed_runs": 1773
+    },
+    "delhi_bihar_base": {
+      "runs": 1674,
+      "trains": 131,
+      "rows": 39475,
+      "completed_runs": 1645
+    },
+    "punjab_bihar_bypass_base": {
+      "runs": 299,
+      "trains": 23,
+      "rows": 15904,
+      "completed_runs": 297
+    },
+    "two_leg_base": {
+      "runs": 3929,
+      "trains": 269,
+      "rows": 104947,
+      "completed_runs": 3843
+    },
+    "two_leg_wide_recommended": {
+      "runs": 4065,
+      "trains": 277,
+      "rows": 106437,
+      "completed_runs": 3975
+    },
+    "at_least_two_regions_wide": {
+      "runs": 4231,
+      "trains": 283,
+      "rows": 120528,
+      "completed_runs": 4141
+    }
+  },
+  "recommended_corridor": {
+    "punjab_anchors": [
+      "JRC",
+      "JUC",
+      "LDH",
+      "ASR"
+    ],
+    "delhi_anchors": [
+      "NDLS",
+      "DLI",
+      "ANVT",
+      "NZM",
+      "DEE"
+    ],
+    "bihar_anchors": [
+      "PNBE",
+      "GAYA",
+      "PPTA",
+      "DNR",
+      "ARA"
+    ],
+    "east_leg_extra": [
+      "DDU"
+    ],
+    "actual_arrival_missing_pct": 7.081,
+    "category_runs": {
+      "SUF": 1556,
+      "MEX": 1080,
+      "TOD": 474,
+      "RAJ": 403,
+      "VNDB": 156,
+      "SHT": 120,
+      "GBR": 104,
+      "DRNT": 86
+    }
+  }
+}
