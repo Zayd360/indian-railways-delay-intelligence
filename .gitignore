@@ -1,0 +1,17 @@
+# Raw data is downloaded in Step 2 and never committed
+data/raw/
+*.parquet
+*.csv.gz
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Local database files
+*.db
+*.sqlite3
+
+# OS / editor
+.DS_Store
+.vscode/
